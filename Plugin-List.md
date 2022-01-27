@@ -1,4 +1,4 @@
-## Plugin list
+[Last update 27/01/2022]
 ### FrontEnd
 - dynmap [[Link]](http://mc.airendothal.com:8042)  
 - mcMMO [[Wiki]](https://mcmmo.org/wiki/Main_Page)
