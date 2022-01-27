@@ -1,7 +1,5 @@
-# Empires Resources
-
-# Plugin list
-## FrontEnd
+## Plugin list
+### FrontEnd
 - dynmap [[Link]](http://mc.airendothal.com:8042)  
 - mcMMO [[Wiki]](https://mcmmo.org/wiki/Main_Page)
 - MythicMobs [Custom config, wiki needed]
@@ -13,7 +11,7 @@
 - TownyDiscordChat [Custom config, wiki needed]
 - TownyGUI [Use /tmenu in game]
 
-## BackEnd 
+### BackEnd 
 [Don't worry about these if you're just testing gameplay]
 
 - Citizens
